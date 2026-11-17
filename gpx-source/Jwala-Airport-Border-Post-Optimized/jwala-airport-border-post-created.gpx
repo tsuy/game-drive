@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+  <metadata>
+    <name>jwala-airport-border-post-created</name>
+    <author>
+      <name>gpx.studio</name>
+      <link href="https://gpx.studio"/>
+    </author>
+  </metadata>
+  <trk>
+    <name>jwala-airport-border-post-created</name>
+    <trkseg>
+      <trkpt lat="-22.05475734985299" lon="29.03336395498897">
+        <ele>613.801784629235</ele>
+      </trkpt>
+      <trkpt lat="-22.054867117186646" lon="29.033458701959376">
+        <ele>614.1118841696606</ele>
+      </trkpt>
+      <trkpt lat="-22.054980543342054" lon="29.03363240473857">
+        <ele>614.644468672386</ele>
+      </trkpt>
+      <trkpt lat="-22.05511958173031" lon="29.03374689066115">
+        <ele>614.9171656164108</ele>
+      </trkpt>
+      <trkpt lat="-22.055302526770348" lon="29.033908750068264">
+        <ele>615.3886153099593</ele>
+      </trkpt>
+      <trkpt lat="-22.05555133164455" lon="29.03406271389531">
+        <ele>615.4062612821581</ele>
+      </trkpt>
+      <trkpt lat="-22.055730617238538" lon="29.034121930751922">
+        <ele>615.0153029978974</ele>
+      </trkpt>
+      <trkpt lat="-22.055840383816673" lon="29.034181147608564">
+        <ele>615.0585376899423</ele>
+      </trkpt>
+      <trkpt lat="-22.055986739120513" lon="29.034279842369642">
+        <ele>614.9817512172826</ele>
+      </trkpt>
+      <trkpt lat="-22.056063575595275" lon="29.03442196282583">
+        <ele>614.9905285922315</ele>
+      </trkpt>
+      <trkpt lat="-22.056074552231763" lon="29.03450486642538">
+        <ele>615.1061578762376</ele>
+      </trkpt>
+      <trkpt lat="-22.056075463982197" lon="29.034567878314732">
+        <ele>615.2603472751803</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
