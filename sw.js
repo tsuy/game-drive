@@ -2,7 +2,7 @@
 
 // App shell version: bump whenever the files below change,
 // so clients pick up the new version.
-const SHELL_CACHE = 'shell-v6';
+const SHELL_CACHE = 'shell-v7';
 // Must match TILE_CACHE in app.js. NOT deleted on shell updates,
 // so downloaded maps survive.
 const TILE_CACHE = 'tiles-v1';
@@ -52,6 +52,10 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // Local photo check (fotos.html) and private originals in photos/: never cache
+  // (the app previews in data/photos/ are cached as usual)
+  const rel = url.pathname.slice(new URL(self.registration.scope).pathname.length);
+  if (/^(photos\/|fotos\.(html|js)$)/.test(rel)) return;
 
   if (TILE_HOSTS.includes(url.hostname)) {
     event.respondWith(tileStrategy(req));

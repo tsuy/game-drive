@@ -180,6 +180,23 @@ Swiss Peak Hill · Jackal Pan · Tommy's View Point · Madikolobe Hide · Jwala 
 The easiest way to edit POIs is [gpx.studio](https://gpx.studio): upload `points-of-interests.gpx`,
 add/move points, download, run the build script.
 
+### Photos (optional layer)
+
+Geotagged photos are shown as orange dots (layer "📷 Photos"); hovering or tapping shows a preview.
+If `data/photos.json` is missing, the layer simply doesn't appear.
+
+1. `qgis/fotos.geojson` – photo positions (matched to the GPX tracks by time),
+   originals in `photos/` (private, only the photos shown in the app).
+2. `python3 tools/build_fotos.py` – thumbnails (`photos/thumbs/`) + camera model → `photos/photos-web.json`.
+3. Check positions in `fotos.html` (local only): mark wrong ones as "not accurate",
+   export the list as CSV → `photos/not-accurate.csv`.
+4. `python3 tools/build_app_photos.py` – all photos except the "not accurate" ones →
+   `data/photos.json` + previews in `data/photos/` (~14 MB, max. 360 px).
+
+Only `data/photos.json` and `data/photos/` are needed for deployment; `photos/` (originals, ~1.3 GB)
+and `fotos.html` / `fotos.js` are not. Previews are cached by the service worker once viewed
+(not part of the offline download).
+
 ---
 
 ## Running & deployment
@@ -333,6 +350,7 @@ The default is therefore **0–10 %** (red from 10 %, 5 % = yellow). Adjustable 
 | `hiddenGroups` | Hidden track groups (JSON array) |
 | `poisHidden` | `'1'` if POIs are hidden |
 | `roadsHidden` | `'1'` if road names are hidden |
+| `photosHidden` | `'1'` if photos are hidden |
 | `colorMode` | `'layer'` (layer colours) or `'slope'` (slope colours) |
 | `slopeMax` | Slope scale in % from which red is used (`6` / `10` / `16`) |
 | `customGpx`, `customGpxName` | Uploaded custom GPX (replaces the default network) |
